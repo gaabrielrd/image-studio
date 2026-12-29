@@ -8,7 +8,7 @@
 
 ## Como testar
 
-1. `npm install`
+1. `python -m pip install -r requirements.txt` e `cd studio && npm ci`
 2. `npm run validate`
 3. <!-- Passos adicionais, se necessário. -->
 

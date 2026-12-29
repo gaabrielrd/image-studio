@@ -1,0 +1,232 @@
+.creation-composer {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 12px 20px 16px;
+  margin-bottom: 28px;
+  container-type: inline-size;
+}
+.editor-head,
+.prompt-pieces,
+.tool-row,
+.compose-actions,
+.model-choices,
+.quantity-group {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.editor-head label {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--ink);
+}
+.editor-head .recipe-trigger {
+  margin-left: auto;
+}
+.editor-head button,
+.tool-row button {
+  border-color: transparent;
+  background: none;
+  padding: 6px 9px;
+  min-height: 32px;
+  color: #bed1e6;
+}
+.editor-head .mode-action,
+.tool-row button:first-child {
+  color: var(--accent);
+}
+.editor-head button[aria-expanded="true"],
+.tool-row button[aria-expanded="true"] {
+  color: var(--accent);
+  background: #1f3954;
+}
+.prompt-pieces {
+  padding-top: 8px;
+}
+.prompt-pieces button {
+  min-height: 28px;
+  background: var(--soft);
+  padding: 4px 10px;
+  color: #c5e9ff;
+}
+.creation-composer .idea {
+  display: block;
+  color: var(--ink);
+  background: transparent;
+  border: none;
+  padding: 8px 0 12px;
+  font-size: 17px;
+  min-height: 80px;
+  max-height: 280px;
+  resize: vertical;
+  field-sizing: content;
+}
+.creation-composer .idea:focus-visible {
+  outline: none;
+}
+.creation-composer:has(.idea:focus) {
+  border-color: var(--accent);
+}
+.manual-note {
+  font-size: 13px;
+  color: #ffda9e;
+  margin-bottom: 8px;
+}
+.tool-row {
+  gap: 4px;
+  margin: 4px -8px 12px;
+}
+.tool-row button span {
+  color: var(--accent);
+  display: inline-flex;
+}
+.compose-actions {
+  gap: clamp(12px, 2cqw, 32px);
+  border-top: 1px solid var(--line);
+  padding-top: 14px;
+}
+.model-choices,
+.quantity-group {
+  gap: 3px;
+  border-radius: 10px;
+  background: #0a1727;
+  padding: 3px;
+}
+.model-choices button,
+.quantity-group button {
+  background: transparent;
+  border-color: transparent;
+  color: var(--muted);
+}
+.model-choices button[aria-pressed="true"],
+.quantity-group button[aria-pressed="true"] {
+  color: var(--ink);
+  background: #214261;
+  border-color: #39668b;
+}
+.model-choices button {
+  display: grid;
+  gap: 2px;
+  text-align: left;
+  justify-items: start;
+  justify-content: start;
+  min-width: 120px;
+  padding: 5px 14px;
+}
+.model-choices button[aria-pressed="true"] small {
+  color: #a4d9ff;
+}
+.quantity-group button {
+  min-width: 38px;
+  font-size: 14px;
+}
+.format-trigger {
+  padding: 6px 12px;
+  gap: 12px;
+  background: transparent;
+  min-height: 50px;
+}
+.format-trigger > span:nth-child(2) {
+  display: grid;
+  text-align: left;
+  gap: 2px;
+}
+.canvas-icon {
+  height: 28px;
+  display: grid;
+  place-items: center;
+}
+.canvas-icon span {
+  border: 1.5px solid currentColor;
+  border-radius: 3px;
+}
+.canvas-options {
+  display: grid;
+  grid-template-columns: repeat(8, minmax(0, 1fr));
+  gap: 8px;
+  margin: 8px 0 20px;
+}
+.canvas-options button {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 10px 4px;
+}
+.compose-actions .generate {
+  min-height: 50px;
+  margin-left: auto;
+  font-size: 15px;
+  padding-inline: clamp(16px, 2.2cqw, 36px);
+  gap: 10px;
+}
+.creation-composer > .error-text {
+  display: block;
+  margin-top: 12px;
+}
+.extra-tools {
+  border-top: 1px solid var(--line);
+  margin-top: 16px;
+  padding: 12px 0 4px;
+}
+.extra-tools > .row {
+  margin-bottom: 12px;
+}
+.extra-tools h2 {
+  font-size: 16px;
+}
+.assistant-panel {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 8px 16px;
+}
+.assistant-panel .spaced {
+  margin: 0;
+}
+.assistant-panel > p,
+.assistant-panel > section {
+  grid-column: 1/-1;
+}
+.actual-prompt,
+.suggestion-text {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  line-height: 1.6;
+  margin: 8px 0 16px;
+  max-height: 220px;
+  overflow: auto;
+}
+@container (max-width:910px) {
+  .compose-actions {
+    gap: 8px;
+  }
+  .model-choices button {
+    padding: 6px 8px;
+    min-width: auto;
+  }
+  .quantity-group button {
+    min-width: 30px;
+    padding-inline: 8px;
+  }
+  .format-trigger {
+    gap: 8px;
+    padding-inline: 8px;
+  }
+  .compose-actions .generate {
+    padding-inline: 12px;
+    font-size: 14px;
+  }
+  .canvas-options {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+@media (max-height: 800px) {
+  .creation-composer .idea {
+    min-height: 68px;
+  }
+  .creation-composer {
+    margin-bottom: 20px;
+  }
+}

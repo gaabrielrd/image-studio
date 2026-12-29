@@ -1,0 +1,130 @@
+{
+  "sprite-knight": [
+    "Cavaleiro aventureiro",
+    "Adventuring knight"
+  ],
+  "sprite-mage": [
+    "Mago de túnica",
+    "Robed wizard"
+  ],
+  "sprite-rogue": [
+    "Ladina ágil",
+    "Agile rogue"
+  ],
+  "sprite-slime": [
+    "Slime expressivo",
+    "Expressive slime"
+  ],
+  "sprite-skeleton": [
+    "Esqueleto inimigo",
+    "Enemy skeleton"
+  ],
+  "sprite-npc": [
+    "Mercador NPC",
+    "Merchant NPC"
+  ],
+  "gear-leather": [
+    "Armadura de couro",
+    "Leather armor"
+  ],
+  "gear-cape": [
+    "Capa curta",
+    "Short cape"
+  ],
+  "gear-armor": [
+    "Armadura metálica",
+    "Metal armor"
+  ],
+  "pose-front": [
+    "Frente · repouso",
+    "Front view · idle"
+  ],
+  "pose-side": [
+    "Perfil · repouso",
+    "Side view · idle"
+  ],
+  "pose-topdown": [
+    "Visão top-down 3/4",
+    "Top-down 3/4 view"
+  ],
+  "pose-jump": [
+    "Salto · ápice",
+    "Jump · apex"
+  ],
+  "pose-attack": [
+    "Ataque · impacto",
+    "Attack · impact"
+  ],
+  "anim-idle": [
+    "Idle · 4 quadros",
+    "Idle · 4 frames"
+  ],
+  "anim-walk": [
+    "Caminhada · 8 quadros",
+    "Walk · 8 frames"
+  ],
+  "anim-run": [
+    "Corrida · 8 quadros",
+    "Run · 8 frames"
+  ],
+  "anim-attack": [
+    "Ataque · 6 quadros",
+    "Attack · 6 frames"
+  ],
+  "anim-hit": [
+    "Dano · 4 quadros",
+    "Hit · 4 frames"
+  ],
+  "anim-death": [
+    "Derrota · 6 quadros",
+    "Defeat · 6 frames"
+  ],
+  "scene-isolated": [
+    "Sprite isolado",
+    "Isolated sprite"
+  ],
+  "scene-grass": [
+    "Tile de grama",
+    "Grass tile"
+  ],
+  "scene-dungeon": [
+    "Tile de masmorra",
+    "Dungeon tile"
+  ],
+  "scene-props": [
+    "Props de inventário",
+    "Inventory props"
+  ],
+  "light-flat": [
+    "Luz uniforme",
+    "Even lighting"
+  ],
+  "light-top-left": [
+    "Luz no canto superior",
+    "Upper corner light"
+  ],
+  "style-pixel": [
+    "Pixel art · clusters limpos",
+    "Pixel art · clean clusters"
+  ],
+  "style-16bit": [
+    "RPG 16-bit",
+    "16-bit RPG"
+  ],
+  "style-8bit": [
+    "Retrô 8-bit",
+    "8-bit retro"
+  ],
+  "style-outline": [
+    "Contorno de 1 pixel",
+    "1-pixel outline"
+  ],
+  "style-sheet": [
+    "Spritesheet · grade 4 × 2",
+    "Sprite sheet · 4 × 2 grid"
+  ],
+  "style-effects": [
+    "Efeitos e partículas",
+    "Effects and particles"
+  ]
+}

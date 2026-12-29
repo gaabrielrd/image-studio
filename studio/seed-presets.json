@@ -1,0 +1,226 @@
+[
+  {
+    "id": "sprite-knight",
+    "name": "Cavaleiro aventureiro",
+    "category": "Characters",
+    "pony": "solo, knight, full body, sword, shield, readable silhouette",
+    "qwen": "One complete knight game sprite with a sword, shield and readable silhouette."
+  },
+  {
+    "id": "sprite-mage",
+    "name": "Mago de túnica",
+    "category": "Characters",
+    "pony": "solo, wizard, pointed hat, robe, staff, full body",
+    "qwen": "One complete wizard sprite with a pointed hat, robe and staff."
+  },
+  {
+    "id": "sprite-rogue",
+    "name": "Ladina ágil",
+    "category": "Characters",
+    "pony": "solo, adult rogue, hood, leather armor, dagger, full body",
+    "qwen": "One complete adult rogue sprite wearing a hood and leather armor, with a dagger."
+  },
+  {
+    "id": "sprite-slime",
+    "name": "Slime expressivo",
+    "category": "Characters",
+    "pony": "solo, slime monster, rounded body, expressive eyes, simple silhouette",
+    "qwen": "One rounded slime enemy sprite with expressive eyes and a simple silhouette."
+  },
+  {
+    "id": "sprite-skeleton",
+    "name": "Esqueleto inimigo",
+    "category": "Characters",
+    "pony": "solo, skeleton warrior, simple bones, short sword, full body",
+    "qwen": "One complete skeleton warrior sprite with simplified bones and a short sword."
+  },
+  {
+    "id": "sprite-npc",
+    "name": "Mercador NPC",
+    "category": "Characters",
+    "pony": "solo, adult merchant, apron, satchel, full body",
+    "qwen": "One complete friendly adult merchant NPC sprite with an apron and satchel."
+  },
+  {
+    "id": "gear-leather",
+    "name": "Armadura de couro",
+    "category": "Clothing",
+    "pony": "brown leather armor, belt, simple readable clothing shapes",
+    "qwen": "Brown leather armor and a belt with clearly readable clothing shapes."
+  },
+  {
+    "id": "gear-cape",
+    "name": "Capa curta",
+    "category": "Clothing",
+    "pony": "short blue cape, compact silhouette, simple folds",
+    "qwen": "A short blue cape with simple folds and a compact silhouette."
+  },
+  {
+    "id": "gear-armor",
+    "name": "Armadura metálica",
+    "category": "Clothing",
+    "pony": "steel armor, broad plates, restrained highlights",
+    "qwen": "Steel armor built from broad readable plates with restrained highlights."
+  },
+  {
+    "id": "pose-front",
+    "name": "Frente · repouso",
+    "category": "Poses",
+    "pony": "front view, standing, neutral pose, feet visible, centered full body",
+    "qwen": "Front-facing neutral standing pose, complete body centered and both feet visible."
+  },
+  {
+    "id": "pose-side",
+    "name": "Perfil · repouso",
+    "category": "Poses",
+    "pony": "side view, facing right, standing, full body, aligned feet",
+    "qwen": "A complete right-facing side-view standing pose, feet aligned on a baseline."
+  },
+  {
+    "id": "pose-topdown",
+    "name": "Visão top-down 3/4",
+    "category": "Poses",
+    "pony": "top-down three-quarter view, RPG sprite, full body, clear head and shoulders",
+    "qwen": "A top-down three-quarter RPG sprite view with readable head, shoulders and feet."
+  },
+  {
+    "id": "pose-jump",
+    "name": "Salto · ápice",
+    "category": "Poses",
+    "pony": "side view, jumping, knees bent, airborne, full body, clear action silhouette",
+    "qwen": "A complete side-view jumping key pose at the apex, knees bent and silhouette clear."
+  },
+  {
+    "id": "pose-attack",
+    "name": "Ataque · impacto",
+    "category": "Poses",
+    "pony": "side view, attack impact pose, extended arm, balanced stance, full body",
+    "qwen": "A complete side-view attack impact key pose, extended arm and balanced stance."
+  },
+  {
+    "id": "anim-idle",
+    "name": "Idle · 4 quadros",
+    "category": "Animations",
+    "pony": "sprite sheet, four frames in one horizontal row, idle breathing cycle, same character, fixed camera, consistent scale, aligned feet, equal spacing",
+    "qwen": "A four-frame horizontal idle breathing sprite sheet of the same character, with equal spacing, fixed camera, consistent scale and foot baseline."
+  },
+  {
+    "id": "anim-walk",
+    "name": "Caminhada · 8 quadros",
+    "category": "Animations",
+    "pony": "sprite sheet, eight frames, four columns two rows, walking cycle, same right-facing character, contact down passing up poses, aligned baseline",
+    "qwen": "An eight-frame walking-cycle sheet in four columns and two rows, ordered left to right then top to bottom. Use contact, down, passing and up poses of the same right-facing character with fixed camera, scale, outfit and baseline."
+  },
+  {
+    "id": "anim-run",
+    "name": "Corrida · 8 quadros",
+    "category": "Animations",
+    "pony": "sprite sheet, eight frames, four columns two rows, running cycle, same right-facing character, dynamic stride, consistent scale, equal spacing",
+    "qwen": "An eight-frame running-cycle sheet in four columns and two rows, same right-facing character and outfit, dynamic stride changes, consistent camera, scale and equal spacing."
+  },
+  {
+    "id": "anim-attack",
+    "name": "Ataque · 6 quadros",
+    "category": "Animations",
+    "pony": "sprite sheet, six frames, three columns two rows, anticipation windup strike follow-through recovery, same character, fixed camera",
+    "qwen": "A six-frame attack sheet in three columns and two rows, showing anticipation, wind-up, strike, follow-through and recovery of the same character with fixed camera and scale."
+  },
+  {
+    "id": "anim-hit",
+    "name": "Dano · 4 quadros",
+    "category": "Animations",
+    "pony": "sprite sheet, four frames in one row, hit reaction, recoil recovery, same character, aligned baseline",
+    "qwen": "A four-frame horizontal hit-reaction sheet from impact and recoil through recovery, with the same character, outfit, scale and baseline."
+  },
+  {
+    "id": "anim-death",
+    "name": "Derrota · 6 quadros",
+    "category": "Animations",
+    "pony": "sprite sheet, six frames, three columns two rows, non-graphic defeat sequence, stagger fall resting pose, same character",
+    "qwen": "A six-frame non-graphic defeat sheet in three columns and two rows, showing stagger, fall and final resting pose while preserving character design, camera and scale."
+  },
+  {
+    "id": "scene-isolated",
+    "name": "Sprite isolado",
+    "category": "Scenery",
+    "pony": "isolated game asset, solid light background, no scenery, generous margin, no cast shadow",
+    "qwen": "An isolated game asset on a solid light background, with generous margins, no scenery and no cast shadow."
+  },
+  {
+    "id": "scene-grass",
+    "name": "Tile de grama",
+    "category": "Scenery",
+    "pony": "grass terrain tile, top-down, seamless repeating texture, consistent pixel scale, no border",
+    "qwen": "A top-down grass terrain tile, consistent pixel scale and matching edges intended for seamless repetition, without a border."
+  },
+  {
+    "id": "scene-dungeon",
+    "name": "Tile de masmorra",
+    "category": "Scenery",
+    "pony": "stone dungeon floor tile, top-down, seamless repeating texture, simple cracks, no border",
+    "qwen": "A top-down stone dungeon floor tile, simple cracks and matching edges intended for seamless repetition, without a border."
+  },
+  {
+    "id": "scene-props",
+    "name": "Props de inventário",
+    "category": "Scenery",
+    "pony": "inventory icon, isolated single item, centered, strong silhouette, plain background, no text",
+    "qwen": "One isolated inventory item icon, centered on a plain background, strong silhouette and no text."
+  },
+  {
+    "id": "light-flat",
+    "name": "Luz uniforme",
+    "category": "Lighting",
+    "pony": "flat even lighting, consistent light direction, readable forms, restrained highlights",
+    "qwen": "Even flat lighting, a consistent light direction, readable forms and restrained highlights."
+  },
+  {
+    "id": "light-top-left",
+    "name": "Luz no canto superior",
+    "category": "Lighting",
+    "pony": "upper-left light, three-tone shading, clear dark outline, no dramatic shadows",
+    "qwen": "Light from the upper left, three-tone shading and a clear dark outline, without dramatic shadows."
+  },
+  {
+    "id": "style-pixel",
+    "name": "Pixel art · clusters limpos",
+    "category": "Styles",
+    "pony": "pixel art, game sprite, crisp square pixels, clean pixel clusters, hard edges, limited palette, no antialiasing",
+    "qwen": "Pixel-art game sprite with crisp square pixels, clean connected pixel clusters, hard edges and a limited palette, without antialiasing."
+  },
+  {
+    "id": "style-16bit",
+    "name": "RPG 16-bit",
+    "category": "Styles",
+    "pony": "16-bit RPG pixel art, compact proportions, readable colors, selective outline, limited palette",
+    "qwen": "A 16-bit RPG pixel-art aesthetic with compact sprite proportions, readable colors, selective outlines and a limited palette."
+  },
+  {
+    "id": "style-8bit",
+    "name": "Retrô 8-bit",
+    "category": "Styles",
+    "pony": "8-bit pixel art, simplified shapes, four-color palette, strong contrast, no gradients",
+    "qwen": "An 8-bit pixel-art aesthetic with simplified shapes, a four-color palette, strong contrast and no smooth gradients."
+  },
+  {
+    "id": "style-outline",
+    "name": "Contorno de 1 pixel",
+    "category": "Styles",
+    "pony": "pixel art, consistent thin dark outline, strong silhouette, separated body parts",
+    "qwen": "Pixel art with a consistent one-pixel-style dark outline, strong silhouette and clear separation between body parts."
+  },
+  {
+    "id": "style-sheet",
+    "name": "Spritesheet · grade 4 × 2",
+    "category": "Styles",
+    "pony": "sprite sheet layout, four columns two rows, eight equal cells, consistent scale, uniform spacing, no labels, no grid lines",
+    "qwen": "A sprite-sheet composition with four columns and two rows of equal cells, consistent scale and uniform spacing, without labels or visible grid lines."
+  },
+  {
+    "id": "style-effects",
+    "name": "Efeitos e partículas",
+    "category": "Styles",
+    "pony": "pixel art effect, readable particles, limited bright palette, crisp edges, dark solid background, no text",
+    "qwen": "A pixel-art visual effect with readable particles, a limited bright palette and crisp edges on a dark solid background, without text."
+  }
+]

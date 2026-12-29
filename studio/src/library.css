@@ -1,0 +1,303 @@
+.catalog-tabs,
+.catalog-tools,
+.catalog-filters,
+.catalog-selection,
+.catalog-group h3,
+.catalog-entry {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.catalog-tabs {
+  border-bottom: 1px solid var(--line);
+  gap: 24px;
+  margin-bottom: 20px;
+}
+.catalog-tabs button {
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  color: var(--muted);
+  padding: 10px 2px;
+  border-bottom: 2px solid transparent;
+}
+.catalog-tabs button span,
+.catalog-group h3 span {
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 400;
+  font-variant-numeric: tabular-nums;
+}
+.catalog-tabs button:hover {
+  color: var(--ink);
+}
+.catalog-tabs button[aria-selected="true"] {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+.catalog-tools {
+  flex-wrap: wrap;
+}
+.catalog-search {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  flex: 1 1 240px;
+  position: relative;
+  color: var(--muted);
+}
+.catalog-search svg {
+  position: absolute;
+  left: 12px;
+  top: calc(50% - 8.5px);
+  pointer-events: none;
+}
+.catalog-search input[type="search"] {
+  width: 100%;
+  padding-left: 38px;
+  font-size: 14px;
+  color: var(--ink);
+}
+.catalog-filters {
+  flex-wrap: wrap;
+  gap: 4px;
+  margin: 12px 0 20px;
+}
+.catalog-filters button.quiet {
+  padding: 6px 12px;
+  min-height: 32px;
+  color: var(--muted);
+  font-size: 13px;
+}
+.catalog-filters button.quiet:hover {
+  color: var(--ink);
+}
+.catalog-tools button[aria-pressed="true"],
+.catalog-filters button.quiet[aria-pressed="true"] {
+  color: var(--accent);
+  background: var(--soft);
+  border-color: transparent;
+}
+.catalog-group + .catalog-group {
+  margin-top: 24px;
+}
+.catalog-group h3 {
+  font-weight: 600;
+  font-size: 14px;
+  gap: 8px;
+  color: var(--ink);
+  margin: 0 0 6px;
+  padding: 0 0 10px;
+  border-bottom: 1px solid var(--line);
+}
+.catalog-group h3 svg {
+  color: var(--accent);
+}
+.catalog-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 390px), 1fr));
+  gap: 4px 28px;
+}
+.catalog-entry {
+  min-width: 0;
+  gap: 0;
+  border-radius: 8px;
+  padding-right: 4px;
+  scroll-margin-bottom: 84px;
+}
+.catalog-entry:hover,
+.catalog-entry:focus-within {
+  background: var(--panel);
+}
+.catalog-entry.is-selected {
+  background: var(--soft);
+}
+.catalog-entry .catalog-pick,
+.recipe-catalog button {
+  background: transparent;
+  border: 0;
+  flex: 1;
+  min-width: 0;
+  padding: 10px 12px;
+  gap: 12px;
+  justify-content: flex-start;
+  text-align: left;
+  color: var(--ink);
+}
+.catalog-entry .catalog-pick:hover,
+.catalog-entry .catalog-pick[aria-pressed="true"] {
+  color: var(--ink);
+  background: transparent;
+  filter: none;
+}
+.catalog-pick svg {
+  color: var(--muted);
+  flex-shrink: 0;
+}
+.catalog-pick:hover svg,
+.is-selected .catalog-pick svg,
+.is-selected .catalog-copy strong {
+  color: var(--accent);
+}
+.catalog-copy {
+  display: grid;
+  flex: 1;
+  min-width: 0;
+  row-gap: 3px;
+}
+.catalog-copy strong,
+.catalog-copy span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.catalog-copy strong {
+  color: var(--ink);
+  font-size: 14px;
+  font-weight: 600;
+}
+.catalog-copy span {
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 400;
+}
+.catalog-pick img,
+.recipe-catalog img,
+.catalog-editor img {
+  width: 48px;
+  height: 48px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+.preset-options {
+  position: relative;
+}
+.preset-options > button.quiet {
+  color: var(--muted);
+  width: 34px;
+  padding: 0;
+}
+.preset-options > button[aria-expanded="true"] {
+  background: var(--soft);
+  color: var(--ink);
+}
+.preset-popover {
+  position: absolute;
+  top: calc(100% + 4px);
+  right: 0;
+  z-index: 5;
+  width: 160px;
+  padding: 4px;
+  border-radius: 10px;
+  background: var(--panel);
+  box-shadow: 0 8px 32px #0008;
+}
+.preset-popover.above {
+  top: auto;
+  bottom: calc(100% + 4px);
+}
+.preset-popover button {
+  width: 100%;
+  justify-content: flex-start;
+  border: 0;
+  background: transparent;
+}
+.preset-popover button:hover {
+  background: var(--soft);
+}
+.catalog-selection {
+  position: sticky;
+  bottom: 0;
+  z-index: 2;
+  justify-content: space-between;
+  margin-top: 24px;
+  padding: 14px 0;
+  background: var(--bg);
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+}
+.catalog-selection [role="status"] {
+  color: var(--ink);
+}
+.catalog-selection [role="status"] span {
+  display: block;
+  margin-top: 2px;
+  color: var(--muted);
+  font-size: 13px;
+}
+.catalog-selection .primary {
+  flex-shrink: 0;
+}
+.catalog-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px 20px;
+  margin: 20px 0;
+}
+.catalog-editor label {
+  display: grid;
+  gap: 8px;
+  color: var(--muted);
+}
+.catalog-editor :is(input, textarea, select) {
+  color: var(--ink);
+}
+.catalog-editor .catalog-tools label {
+  margin-right: auto;
+}
+.recipe-catalog {
+  margin-top: 16px;
+}
+.recipe-catalog button {
+  width: 100%;
+  padding: 14px;
+  color: var(--accent);
+}
+.recipe-catalog button:hover {
+  background: var(--panel);
+}
+.catalog-empty {
+  padding: 40px 0;
+  color: var(--muted);
+  text-align: center;
+}
+.catalog-empty button {
+  margin-left: 12px;
+}
+
+dialog.preset-drawer {
+  position: fixed;
+  margin: 0;
+  inset: 0 0 0 auto;
+  width: min(560px, 100%);
+  max-width: 100%;
+  height: 100dvh;
+  max-height: 100dvh;
+  padding: 24px 24px 0;
+  background: var(--panel);
+  color: var(--ink);
+  border: 0;
+  border-radius: 0;
+}
+dialog.preset-drawer[open] {
+  display: grid;
+  grid-template-rows: auto auto auto minmax(0, 1fr) auto;
+}
+.preset-drawer::backdrop {
+  background: #030917b8;
+}
+.preset-drawer .catalog-tools {
+  margin-top: 20px;
+}
+.preset-drawer .catalog-content {
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 4px 12px 8px 4px;
+}
+.preset-drawer .catalog-entry:hover {
+  background: var(--soft);
+}
+.preset-drawer .catalog-selection {
+  margin: 0;
+  background: var(--panel);
+}
